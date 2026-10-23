@@ -6,7 +6,7 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 13:55:03 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/23 15:53:27 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/23 18:10:57 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,12 +18,10 @@
 
 int    main(int c, char **v)
 {
-    char    *str = ft_memchr(v[1], atoi(v[2]), atoi(v[3]));
-    char    *str2 =memchr(v[1], atoi(v[2]), atoi(v[3]));
-if (c == 4)
+    if (c == 2)
     {
-        printf("taille : %s\n", str);
-        printf("taille : %s\n", str2);
+        printf("Ma fonction : %d\n", ft_atoi(v[1]));
+        printf("Ma fonction : %d\n", atoi(v[1]));
     }
     return (0);
 }
