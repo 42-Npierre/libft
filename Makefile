@@ -27,6 +27,8 @@ SRCS=	ft_isalpha.c \
 
 OBJS= $(SRCS:.c=.o)
 
+all: $(NAME)
+
 $(NAME): $(OBJS)
 	$(CC) $(CFLAGS) $^ -o $@
 
@@ -36,4 +38,9 @@ $(NAME): $(OBJS)
 clean:
 	rm -f $(OBJS)
 
-.PHONY: clean
+fclean:	clean
+	rm -f $(NAME)
+
+re: fclean all
+
+.PHONY: all clean fclean re
