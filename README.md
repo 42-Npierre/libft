@@ -68,5 +68,3 @@ This library is handcrafted, Ai is not involved in the entire process of creatin
 | **atoi** | tmp |
 | **strdup** | tmp |
 | **calloc** | tmp |
-
-<a href="https://exemple.com" target="_blank" rel="noopener noreferrer">Texte du lien</a>
