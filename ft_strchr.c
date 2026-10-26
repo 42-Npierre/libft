@@ -6,7 +6,7 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 17:38:04 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/23 13:51:23 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/25 10:23:27 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 char *ft_strchr(const char *s, int c)
 {
-	int	i;
+	int		i;
 	char	*p;
 
 	p = (char *)s;

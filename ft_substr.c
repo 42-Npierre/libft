@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_substr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gauch <gauch@student.42.fr>                +#+  +:+       +#+        */
+/*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/24 15:15:49 by gauch             #+#    #+#             */
-/*   Updated: 2026/10/24 16:51:11 by gauch            ###   ########.fr       */
+/*   Updated: 2026/10/25 10:12:40 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ char *ft_substr(char const *s, unsigned int start, size_t len)
 	size_t	i;
 
 	i = 0;
-	ptr = malloc(sizeof(char) * len - start + 1);
+	ptr = ft_calloc(len - start + 1, sizeof(char));
 	if (!ptr)
 		return (NULL);
 	while (start < len)
@@ -27,7 +27,6 @@ char *ft_substr(char const *s, unsigned int start, size_t len)
 		i++;
 		start++;
 	}
-	ptr[i] = '\0';
 	return (ptr);
 }
 
