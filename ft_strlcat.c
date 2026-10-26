@@ -6,7 +6,7 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 14:05:00 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/22 17:07:02 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/26 14:11:56 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	len_dst = ft_strlen(dst);
 	len = len_dst + ft_strlen(src);
 	if (len_dst >= size)
-		return (len);
+		return (ft_strlen(src));
 	while (src[i] && i < size - len_dst - 1)
 	{
 		dst[i + len_dst] = src[i];

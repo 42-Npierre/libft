@@ -1,6 +1,6 @@
 NAME= libft.a
 CC= gcc
-CFLAGS= -Wall -Werror -Wextra
+CFLAGS= -Wall -Werror -Wextra -g
 AR= ar
 ARFLAGS= rcs
 SRCS=	ft_isalpha.c \
@@ -30,6 +30,7 @@ SRCS=	ft_isalpha.c \
 		ft_strjoin.c \
 		ft_strtrim.c \
 		ft_split.c \
+		ft_itoa.c \
 		main.c
 
 OBJS= $(SRCS:.c=.o)

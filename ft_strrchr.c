@@ -6,7 +6,7 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 13:55:39 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/23 14:17:27 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/26 15:48:45 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,14 +15,14 @@
 char	*ft_strrchr(const char *s, int c)
 {
 	int	i;
-	char	*p;
+	char	*ptr;
 
 	i = ft_strlen(s);
-	p = (char *)s;
+	ptr = (char *)s;
 	while (i >= 0)
 	{
-		if (p[i] == (char)c)
-			return (p + i);
+		if (ptr[i] == (char)c)
+			return (ptr + i);
 		i--;
 	}
 	return (NULL);
