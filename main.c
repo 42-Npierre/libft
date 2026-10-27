@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
+/*   By: gauch <gauch@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 13:55:03 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/26 18:27:02 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/27 16:25:39 by gauch            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,8 +16,10 @@
 #include <ctype.h>
 #include <string.h>
 
-int    main()
+int    main(int c, char **v)
 {
-        printf("Nombre: %s\n", ft_itoa(102));
+    if (c != 2)
+        return (0);
+    printf("Nombre: %s\n", ft_itoa(atoi(v[1])));
     return (0);
 }

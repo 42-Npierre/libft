@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_itoa.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
+/*   By: gauch <gauch@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/26 15:58:05 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/26 18:25:04 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/27 16:37:17 by gauch            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,10 +36,13 @@ static int	intlen(int nb)
 char	*ft_itoa(int n)
 {
 	char		*str;
-	int			i;
-	const int	len = intlen(n);
+	int			len;
 
-	i = 0;
+	len = intlen(n);
+	if (n == 0)
+		return (ft_strdup("0"));
+	if (n == -2147483648)
+		return (ft_strdup("-2147483648"));
 	str = ft_calloc(len + 1, sizeof(char));
 	if (!str)
 		return (NULL);
@@ -48,13 +51,42 @@ char	*ft_itoa(int n)
 		n *= -1;
 		str[0] = '-';
 	}
-	while (n > 10)
+	while (n >= 10)
 	{
-		str[len - i - 1] = (n % 10) + '0';
+		str[len - 1] = (n % 10) + '0';
 		n = n / 10;
-		i++;
+		len--;
 	}
-	str[len - i - 1] = n + '0';
-	str[len] = '\0';
+	str[len - 1] = n + '0';
 	return (str);
 }
+
+// char	*ft_itoa(int n)
+// {
+// 	char		*str;
+// 	int			i;
+// 	const int	len = intlen(n);
+
+// 	i = 0;
+// 	if (n == 0)
+// 		return (ft_strdup("0"));
+// 	if (n == -2147483648)
+// 		return (ft_strdup("-2147483648"));
+// 	str = ft_calloc(len + 1, sizeof(char));
+// 	if (!str)
+// 		return (NULL);
+// 	if (n < 0)
+// 	{
+// 		n *= -1;
+// 		str[0] = '-';
+// 	}
+// 	while (n >= 10)
+// 	{
+// 		str[len - i - 1] = (n % 10) + '0';
+// 		n = n / 10;
+// 		i++;
+// 	}
+// 	str[len - i - 1] = n + '0';
+// 	str[len] = '\0';
+// 	return (str);
+// }
