@@ -6,7 +6,7 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 13:55:03 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/28 13:50:47 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/28 18:06:26 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,5 +23,5 @@ int main(void)
     int fd;
 
     fd = open("test.txt", O_RDWR | O_CREAT, 0777);
-    ft_putchar_fd('t', fd);
+    ft_putnbr_fd(123456, fd);
 }
