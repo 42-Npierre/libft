@@ -6,13 +6,13 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/25 11:38:39 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/26 17:37:07 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/28 12:17:15 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	linenumber(char const *s, char c)
+static int	line_number(char const *s, char c)
 {
 	int	i;
 	int	line;
@@ -35,7 +35,7 @@ int	linenumber(char const *s, char c)
 	return (line);
 }
 
-static char	*strinarray(char const *s, size_t start, size_t end)
+static char	*str_in_array(char const *s, size_t start, size_t end)
 {
 	size_t	i;
 	char	*str;
@@ -65,20 +65,13 @@ static char	**free_all(char **array, size_t	line)
 	free(array);
 	return (NULL);
 }
-
-
-char	**ft_split(char const *s, char c)
+static char	**fill_tab(char **array, char const *s, size_t i, char c)
 {
-	size_t	i;
 	size_t	iar;
 	size_t	start;
-	char	**array;
 
-	i = 0;
 	iar = 0;
-	array = ft_calloc(linenumber(s, c) + 1, sizeof(char *));
-	if (!array)
-		return (NULL);
+	start = i;
 	while (s[i])
 	{
 		if(s[i] != c)
@@ -86,12 +79,28 @@ char	**ft_split(char const *s, char c)
 			start = i;
 			while (s[i] && s[i] != c)
 				i++;
-			array[iar++] = strinarray(s, start, i);
+			array[iar] = str_in_array(s, start, i);
 			if (!array[iar])
-				return (free_all(array, linenumber(s, c)));
+				return (free_all(array, line_number(s, c)));
+			iar++;
 		}
 		else
 			i++;
 	}
+	return (array);
+}
+
+char	**ft_split(char const *s, char c)
+{
+	size_t	i;
+	char	**array;
+
+	i = 0;
+	if (!s)
+		return (NULL);
+	array = ft_calloc(line_number(s, c) + 1, sizeof(char *));
+	if (!array)
+		return (NULL);
+	array = fill_tab(array, s, i, c);
 	return (array);
 }

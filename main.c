@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gauch <gauch@student.42.fr>                +#+  +:+       +#+        */
+/*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 13:55:03 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/27 16:25:39 by gauch            ###   ########.fr       */
+/*   Updated: 2026/10/28 13:50:47 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,11 +15,13 @@
 #include <stdlib.h>
 #include <ctype.h>
 #include <string.h>
+#include <fcntl.h>
+#include <unistd.h>
 
-int    main(int c, char **v)
+int main(void)
 {
-    if (c != 2)
-        return (0);
-    printf("Nombre: %s\n", ft_itoa(atoi(v[1])));
-    return (0);
+    int fd;
+
+    fd = open("test.txt", O_RDWR | O_CREAT, 0777);
+    ft_putchar_fd('t', fd);
 }
