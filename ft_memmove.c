@@ -6,7 +6,7 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 14:25:11 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/21 16:41:06 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/29 14:58:28 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,14 +14,14 @@
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
-	char	*tmp;
+	char		*tmp;
 	const char	*tmpto;
 
 	tmp = dest;
 	tmpto = src;
 	if (dest > src)
 	{
-		while(n)
+		while (n)
 		{
 			n--;
 			tmp[n] = tmpto[n];
@@ -31,5 +31,3 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 		dest = ft_memcpy(dest, src, n);
 	return (dest);
 }
-
-

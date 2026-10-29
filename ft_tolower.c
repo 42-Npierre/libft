@@ -6,11 +6,11 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 17:29:46 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/23 14:49:06 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/29 14:56:52 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int ft_tolower(int c)
+int	ft_tolower(int c)
 {
 	if (c >= 'A' && c <= 'Z')
 		c += 32;

@@ -6,13 +6,13 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 16:41:43 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/23 17:58:48 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/29 14:52:51 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char *ft_strnstr(const char *big, const char *little, size_t len)
+char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
 	size_t	i;
 	size_t	j;
@@ -28,7 +28,7 @@ char *ft_strnstr(const char *big, const char *little, size_t len)
 	while (sbig[i] && i < len)
 	{
 		j = 0;
-		while (sbig[i + j] == slittle[j])
+		while (sbig[i + j] == slittle[j] && i + j < len)
 		{
 			if (slittle[j + 1] == '\0')
 				return (&sbig[i]);

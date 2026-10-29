@@ -6,7 +6,7 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 15:59:29 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/23 18:50:56 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/29 17:51:47 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,19 +15,17 @@
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
 	size_t	i;
-	char	*ptr1;
-	char	*ptr2;
+	int		comp;
 
 	i = 0;
-	ptr1 = (void *)s1;
-	ptr2 = (void *)s2;
-	if (n == 0)
+	if (!s1 || !s2)
 		return (0);
-	while (i < n - 1)
+	while (i < n)
 	{
-		if (ptr1[i] != ptr2[i])
-			return (ptr1[i] - ptr2[i]);
+		comp = ((unsigned char *)s1)[i] - ((unsigned char *)s2)[i];
+		if (comp)
+			return (comp);
 		i++;
 	}
-	return (ptr1[i] - ptr2[i]);
+	return (0);
 }

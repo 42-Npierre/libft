@@ -6,17 +6,19 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 16:23:43 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/28 16:47:43 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/29 15:02:05 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void ft_putstr_fd(char *s, int fd)
+void	ft_putstr_fd(char *s, int fd)
 {
 	int	i;
 
 	i = 0;
+	if (!s)
+		return ;
 	if (fd < 0)
 		return ;
 	while (s[i])

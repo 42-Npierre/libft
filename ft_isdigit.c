@@ -6,15 +6,15 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 11:22:40 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/20 13:46:38 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/29 14:52:33 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int ft_isdigit(int c)
+int	ft_isdigit(int c)
 {
-    if (c >= 48 && c <= 57)
-        return(1);
-    return(0);
+	if (c >= 48 && c <= 57)
+		return (1);
+	return (0);
 }

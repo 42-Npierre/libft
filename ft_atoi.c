@@ -6,15 +6,15 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 17:59:47 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/23 18:14:36 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/29 14:52:59 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_atoi(const char *nptr)
 {
-	int	i;
-	int	sign;
-	int	res;
+	int		i;
+	int		sign;
+	int		res;
 	char	*str;
 
 	i = 0;

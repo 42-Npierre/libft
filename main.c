@@ -6,7 +6,7 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 13:55:03 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/28 18:06:26 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/29 17:32:02 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,10 +18,18 @@
 #include <fcntl.h>
 #include <unistd.h>
 
-int main(void)
-{
-    int fd;
 
-    fd = open("test.txt", O_RDWR | O_CREAT, 0777);
-    ft_putnbr_fd(123456, fd);
+int	main(void)
+{
+	char	*str1 = "a";
+	t_list	*lst;
+
+	lst = ft_lstnew(str1);
+	ft_lstadd_front(&lst, ft_lstnew("a"));
+	ft_lstadd_front(&lst, ft_lstnew("b"));
+	ft_lstadd_front(&lst, ft_lstnew("c"));
+	ft_lstadd_front(&lst, ft_lstnew("d"));
+	ft_lstadd_front(&lst, ft_lstnew("e"));
+	ft_lstlast(lst);
+	printf("lst number: %s\n", (char *)lst->content);
 }

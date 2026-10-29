@@ -6,7 +6,7 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/24 15:15:49 by gauch             #+#    #+#             */
-/*   Updated: 2026/10/28 11:56:31 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/29 15:01:54 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	size_t	i;
 	size_t	rlen;
 
-	if(!s)
+	if (!s)
 		return (NULL);
 	i = 0;
 	rlen = reallen(ft_strlen(s), start, len);
@@ -42,4 +42,3 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	}
 	return (ptr);
 }
-

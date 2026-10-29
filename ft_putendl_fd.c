@@ -6,13 +6,13 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 17:55:27 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/28 17:59:55 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/29 15:00:17 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void ft_putendl_fd(char *s, int fd)
+void	ft_putendl_fd(char *s, int fd)
 {
 	int	i;
 

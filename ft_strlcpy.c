@@ -6,7 +6,7 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 10:40:30 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/26 11:44:01 by npierre          ###   ########.fr       */
+/*   Updated: 2026/10/29 14:57:29 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,14 +19,13 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 
 	i = 0;
 	len = ft_strlen(src);
-	while (src[i] && i != size)
+	if (size == 0)
+		return (len);
+	while (src[i] && i < size - 1)
 	{
 		dst[i] = src[i];
 		i++;
 	}
-	if (i < 1)
-		dst[i] = '\0';
-	else
-		dst[i - 1] = '\0';
+	dst[i] = '\0';
 	return (len);
 }
