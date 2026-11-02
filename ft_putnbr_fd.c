@@ -6,7 +6,7 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 18:01:38 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/29 15:01:35 by npierre          ###   ########.fr       */
+/*   Updated: 2026/11/02 13:44:45 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,24 +14,11 @@
 
 void	ft_putnbr_fd(int n, int fd)
 {
-	if (n == -2147483648)
-	{
-		write(fd, "-2147483648", 11);
-		return ;
-	}
-	if (n < 0)
-	{
-		write(fd, "-", 1);
-		n = -n;
-	}
-	if (n <= 9)
-	{
-		n = n + '0';
-		write(fd, &n, 1);
-	}
-	else
-	{
-		ft_putnbr_fd((n / 10), fd);
-		ft_putnbr_fd((n % 10), fd);
-	}
+	char	*str;
+	size_t	len;
+
+	str = ft_itoa(n);
+	len = ft_strlen(str);
+	write(fd, str, len);
+	free(str);
 }
