@@ -6,7 +6,7 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/25 11:38:39 by npierre           #+#    #+#             */
-/*   Updated: 2026/10/29 14:59:55 by npierre          ###   ########.fr       */
+/*   Updated: 2026/11/03 11:15:02 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,7 +52,7 @@ static char	*str_in_array(char const *s, size_t start, size_t end)
 	return (str);
 }
 
-static char	**free_all(char **array, size_t	line)
+static void	*free_all(char **array, size_t	line)
 {
 	size_t	i;
 
@@ -82,7 +82,10 @@ static char	**fill_tab(char **array, char const *s, size_t i, char c)
 				i++;
 			array[iar] = str_in_array(s, start, i);
 			if (!array[iar])
-				return (free_all(array, line_number(s, c)));
+			{
+				array = free_all(array, line_number(s, c));
+				return (array);
+			}
 			iar++;
 		}
 		else
