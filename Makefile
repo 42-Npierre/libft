@@ -1,6 +1,6 @@
 NAME= libft.a
 CC= gcc
-CFLAGS= -Wall -Werror -Wextra -g
+CFLAGS= -Wall -Werror -Wextra
 AR= ar
 ARFLAGS= rcs
 SRCS=	ft_isalpha.c \
@@ -46,23 +46,32 @@ SRCS=	ft_isalpha.c \
 		ft_lstclear.c \
 		ft_lstiter.c \
 		ft_lstmap.c \
+		ft_printf.c \
+		ft_put_chars.c \
+		ft_put_nbrs.c \
 
 OBJS= $(SRCS:.c=.o)
 
 all: $(NAME)
+	@echo "\e[1;92mdone\e[0m"
 
 $(NAME): $(OBJS)
-	$(AR) $(ARFLAGS) $@ $^
+	@echo "\e[0;33marchive creation\e[0m in progress"
+	@$(AR) $(ARFLAGS) $@ $^
+	@echo "\e[0;32marchive\e[0m completed"
 
 %.o: %.c
-	$(CC) $(CFLAGS) -c $< -o $@
+	@echo "\e[33mcompilation\e[0m in progress for:" $<
+	@$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
-	rm -f $(OBJS)
+	@echo "\e[1;31mcleaning\e[0m files"
+	@rm -f $(OBJS)
 
 fclean:	clean
-	rm -f $(NAME)
+	@echo "\e[1;31mcleaning\e[0m archive"
+	@rm -f $(NAME)
 
 re: fclean all
 
-.PHONY: all clean fclean re
+.PHONY: all debug clean fclean re

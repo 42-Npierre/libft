@@ -42,7 +42,7 @@ This library is handcrafted, Ai is not involved in the entire process of creatin
 | -------- | ----- |
 | ft_isalpha | This function detect if the character is an alphabetical character |
 | ft_isdigit | This function detect if the character is a number |
-| ft_isalnum | This function detect if the character is an alphabetical character or a numer |
+| ft_isalnum | This function detect if the character is an alphabetical character or a number |
 | ft_isascii | This function detect if the character is an [ascii](http://manpagesfr.free.fr/man/man7/ascii.7.html) character |
 | ft_isprint | This function detect if the character is a printable character (including spaces) |
 | ft_strlen | This function return the number of bytes (without the '\0') in a pointed string |

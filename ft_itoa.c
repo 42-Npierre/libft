@@ -6,13 +6,13 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/26 15:58:05 by npierre           #+#    #+#             */
-/*   Updated: 2026/11/03 11:05:06 by npierre          ###   ########.fr       */
+/*   Updated: 2026/11/25 14:34:53 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static int	intlen(int nb)
+int	intlen(int nb)
 {
 	int	len;
 
