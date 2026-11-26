@@ -6,12 +6,11 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 12:09:48 by npierre           #+#    #+#             */
-/*   Updated: 2026/11/25 14:40:05 by npierre          ###   ########.fr       */
+/*   Updated: 2026/11/18 11:54:20 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
-#include "libft.h"
 
 static int	detect_conv(size_t i, const char *conv, va_list args)
 {

@@ -6,12 +6,11 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 14:20:24 by npierre           #+#    #+#             */
-/*   Updated: 2026/11/25 14:40:12 by npierre          ###   ########.fr       */
+/*   Updated: 2026/11/06 17:41:47 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
-#include "libft.h"
 
 int	ft_put_char(int c)
 {

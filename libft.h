@@ -6,13 +6,14 @@
 /*   By: npierre <npierre@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 15:02:50 by npierre           #+#    #+#             */
-/*   Updated: 2026/11/25 14:35:23 by npierre          ###   ########.fr       */
+/*   Updated: 2026/11/25 15:09:23 by npierre          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef LIBFT_H
 # define LIBFT_H
 
+# include "ft_printf.h"
 # include <stddef.h>
 # include <stdlib.h>
 # include <unistd.h>

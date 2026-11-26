@@ -82,14 +82,14 @@ This library is handcrafted, Ai is not involved in the entire process of creatin
 
 ### Part 3 : Linked List
 
-| Function | usage |
-| -------- | ----- |
-| ft_lstnew | This function create a new malloc node with a specified content |
-| ft_lstadd_front | This function add a new node at the start of a list |
-| ft_lstsize | This function return the length of a given list |
-| ft_lstlast | This function return the last node of a specified list |
-| ft_lstadd_back | This function This function add a new node at the end of a list |
-| ft_lstdelone | This function delete the content of a single node with a del function, and free the node itself|
-| ft_lstclear | This function delete the content of a node an all it successor with a del function, and free the nodes itself |
-| ft_lstiter | This function applie the function f though all iteration of nodes in the list, modifing the content of each nodes |
-| ft_lstmap | This function applie the function f though all iteration of nodes in the list, modifing the content of each nodes and creating a new list resulting of all the modification, the content can also be deleted if an error occure |
+| Function        | usage                                                                                                                                                                                                                           |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ft_lstnew       | This function create a new malloc node with a specified content                                                                                                                                                                 |
+| ft_lstadd_front | This function add a new node at the start of a list                                                                                                                                                                             |
+| ft_lstsize      | This function return the length of a given list                                                                                                                                                                                 |
+| ft_lstlast      | This function return the last node of a specified list                                                                                                                                                                          |
+| ft_lstadd_back  | This function This function add a new node at the end of a list                                                                                                                                                                 |
+| ft_lstdelone    | This function delete the content of a single node with a del function, and free the node itself                                                                                                                                 |
+| ft_lstclear     | This function delete the content of a node an all it successor with a del function, and free the nodes itself                                                                                                                   |
+| ft_lstiter      | This function applie the function f though all iteration of nodes in the list, modifing the content of each nodes                                                                                                               |
+| ft_lstmap       | This function applie the function f though all iteration of nodes in the list, modifing the content of each nodes and creating a new list resulting of all the modification, the content can also be deleted if an error occure |
